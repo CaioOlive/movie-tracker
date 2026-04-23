@@ -1,2 +1,2 @@
 # movie-tracker
-Projeto pessoal de um sistema de registro de filmes
+Personal movie tracking system built in Python.
